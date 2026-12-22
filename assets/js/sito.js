@@ -1,6 +1,9 @@
 {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
+  // Scorrimento morbido solo dopo l'apertura, così gli indirizzi con #sezione arrivano subito
+  addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('fluida'), 300));
+
   // Menu su telefono
   const menu = $('.menu'), nav = $('#nav');
   const apri = si => { menu.setAttribute('aria-expanded', si); nav.classList.toggle('aperto', si); };
@@ -8,19 +11,27 @@
   nav.onclick = e => { if (e.target.closest('a')) apri(false); };
   addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('aperto')) { apri(false); menu.focus(); } });
 
+  // Cambio lingua: si resta nella sezione che si sta leggendo
+  $('.lingue').onclick = e => {
+    const a = e.target.closest('a');
+    if (!a) return;
+    const qui = $$('main > section, footer').filter(s => s.getBoundingClientRect().top < innerHeight / 3).pop();
+    a.hash = qui && qui.id !== 'inizio' ? qui.id : '';
+  };
+
   // Lettore
-  const audio = $('audio'), cursore = $('.cursore'), barra = $('.barra'), DURATA = 688.77;
+  const audio = $('audio'), cursore = $('.cursore'), barra = $('.barra'), DURATA = 688.77, testi = $('.ascolto').dataset;
   const tempo = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
   const mostra = s => {
     document.body.style.setProperty('--suonato', (s / DURATA * 100).toFixed(2) + '%');
     $$('.ora').forEach(o => o.textContent = tempo(s));
     cursore.value = s;
-    cursore.setAttribute('aria-valuetext', tempo(s) + ' di 11:29');
+    cursore.setAttribute('aria-valuetext', tempo(s) + ' ' + testi.di + ' 11:29');
   };
   const stato = () => {
     const suona = !audio.paused;
     document.body.classList.toggle('suona', suona);
-    $$('.play').forEach(b => b.setAttribute('aria-label', suona ? 'Metti in pausa' : 'Ascolta Salve, Mater misericordiae'));
+    $$('.play').forEach(b => b.setAttribute('aria-label', suona ? testi.pausa : testi.play));
   };
   const avvia = () => audio.play().then(() => { $('.errore').hidden = true; barra.hidden = false; })
     .catch(e => { if (e.name !== 'AbortError') $('.errore').hidden = false; });
@@ -44,7 +55,8 @@
     $$('.autore').forEach(a => a.hidden = !a.querySelector('li:not([hidden])'));
     [...filtri.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.tipo === tipo));
     const n = opere.filter(o => !o.hidden).length, m = $$('.autore:not([hidden])').length;
-    $('.conta').textContent = n + ' opere di ' + m + ' autori';
+    const c = $('.conta');
+    c.textContent = c.dataset.testo.replace('{n}', n).replace('{m}', m);
   };
   filtri.hidden = false;
   filtri.onclick = e => { const b = e.target.closest('button'); if (b) filtra(b.dataset.tipo); };

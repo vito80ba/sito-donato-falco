@@ -14,7 +14,8 @@
 }
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html.fluida{scroll-behavior:smooth}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--notte);color:var(--inchiostro);font:400 19px/1.55 Alegreya,"Gill Sans",sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
 ul,ol{list-style:none}
@@ -33,9 +34,13 @@ section,footer{padding:var(--fascia) var(--lato)}
 /* Testata */
 .testata{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:60px;padding:0 var(--lato);background:var(--notte);color:var(--luce)}
 .marchio{font:500 24px/1 Bodoni,Didot,serif;text-decoration:none;white-space:nowrap}
-.testata nav{display:flex;gap:22px}
+.testata nav{display:flex;gap:20px}
+#nav{margin-left:auto}
 .testata nav a{padding:16px 0;text-decoration:none;font-size:18px}
 .testata nav a:hover{text-decoration:underline}
+.testata .lingue{gap:2px;margin-left:8px}
+.testata .lingue a{display:grid;place-items:center;min-width:36px;min-height:44px;padding:0 6px;font-size:16px}
+.lingue [aria-current]{background:var(--ottone);color:var(--notte);font-weight:700}
 .menu{display:none;background:none;border:1px solid currentColor;padding:8px 16px;min-height:44px}
 
 /* Apertura */
@@ -146,13 +151,20 @@ figcaption{margin-top:12px;line-height:1.4}
 .barra .ora{font-variant-numeric:tabular-nums}
 .filo{position:absolute;left:0;top:-3px;height:3px;width:var(--suonato,0%);background:var(--ottone)}
 
-@media (max-width:1080px){
+@media (max-width:1239px){
   .menu{display:block}
-  .testata nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:4px var(--lato) 20px;background:var(--notte);max-height:calc(100vh - 60px);overflow:auto}
-  .testata nav.aperto{display:flex}
-  .testata nav a{padding:11px 0;font-size:21px}
+  .testata .lingue{margin-left:auto}
+  .menu{order:3}
+  .testata #nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:4px var(--lato) 20px;background:var(--notte);max-height:calc(100vh - 60px);overflow:auto}
+  .testata #nav.aperto{display:flex}
+  .testata #nav a{padding:11px 0;font-size:21px}
 }
 @media (max-width:760px){
+  .testata{gap:10px}
+  .marchio{font-size:20px}
+  .testata .lingue{gap:0}
+  .testata .lingue a{min-width:32px;padding:0 4px}
+  .menu{padding:8px 11px}
   body{font-size:18px}
   .apertura,.biografia,.studi,.pisa,.attivita,.gruppo,.galleria{grid-template-columns:minmax(0,1fr)}
   .nome{padding:28px 0 0}
@@ -172,4 +184,10 @@ figcaption{margin-top:12px;line-height:1.4}
   .spartiti .testo{grid-column:1/-1}
   .foglio strong{font-size:20px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html.fluida{scroll-behavior:auto}}
+@media (max-width:374px){
+  .testata{gap:6px}
+  .marchio{font-size:17px}
+  .testata .lingue a{min-width:28px;padding:0 2px}
+  .menu{padding:8px 8px}
+}

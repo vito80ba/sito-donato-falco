@@ -1,22 +1,31 @@
 - titolo: Musica
+  en: Music
+  fr: Musique
+  de: Musik
   voci:
-    - {anno: "2006", testo: "<cite>Gloria</cite> per assemblea liturgica, coro misto e organo, EurArte"}
-    - {anno: "2005", testo: "<cite>Regina caeli</cite> per coro misto e organo, EurArte"}
-    - {anno: "2002", testo: "<cite>Ottava fuga</cite> per coro di voci bianche, Pizzicato"}
-    - {anno: "", testo: "Canti per la liturgia in “La Vita in Cristo e nella Chiesa”, Roma"}
+    - {anno: "2006", testo: "<cite>Gloria</cite> per assemblea liturgica, coro misto e organo, EurArte", en: "<cite>Gloria</cite> for congregation, mixed choir and organ, EurArte", fr: "<cite>Gloria</cite> pour assemblée, chœur mixte et orgue, EurArte", de: "<cite>Gloria</cite> für Gemeinde, gemischten Chor und Orgel, EurArte"}
+    - {anno: "2005", testo: "<cite>Regina caeli</cite> per coro misto e organo, EurArte", en: "<cite>Regina caeli</cite> for mixed choir and organ, EurArte", fr: "<cite>Regina caeli</cite> pour chœur mixte et orgue, EurArte", de: "<cite>Regina caeli</cite> für gemischten Chor und Orgel, EurArte"}
+    - {anno: "2002", testo: "<cite>Ottava fuga</cite> per coro di voci bianche, Pizzicato", en: "<cite>Ottava fuga</cite> for children’s choir, Pizzicato", fr: "<cite>Ottava fuga</cite> pour chœur d’enfants, Pizzicato", de: "<cite>Ottava fuga</cite> für Kinderchor, Pizzicato"}
+    - {anno: "", testo: "Canti per la liturgia in “La Vita in Cristo e nella Chiesa”, Roma", en: "Liturgical songs in “La Vita in Cristo e nella Chiesa”, Rome", fr: "Chants liturgiques dans « La Vita in Cristo e nella Chiesa », Rome", de: "Liturgische Gesänge in „La Vita in Cristo e nella Chiesa“, Rom"}
 - titolo: Dischi
+  en: Recordings
+  fr: Disques
+  de: Tonträger
   voci:
-    - {anno: "2007", testo: "<cite>Vi aspetto</cite>, raccolta di canti per la celebrazione eucaristica del 2 settembre"}
-    - {anno: "2006", testo: "<cite>Cantare il Natale</cite>, Coro di voci bianche Nova Artistudium e Coro Sudcontrocanto"}
+    - {anno: "2007", testo: "<cite>Vi aspetto</cite>, raccolta di canti per la celebrazione eucaristica del 2 settembre", en: "<cite>Vi aspetto</cite>, collection of songs for the Eucharistic celebration of 2 September", fr: "<cite>Vi aspetto</cite>, recueil de chants pour la célébration eucharistique du 2 septembre", de: "<cite>Vi aspetto</cite>, Liedersammlung zur Eucharistiefeier am 2. September"}
+    - {anno: "2006", testo: "<cite>Cantare il Natale</cite>, Coro di voci bianche Nova Artistudium e Coro Sudcontrocanto", en: "<cite>Cantare il Natale</cite>, Nova Artistudium children’s choir and Coro Sudcontrocanto", fr: "<cite>Cantare il Natale</cite>, chœur d’enfants Nova Artistudium et Coro Sudcontrocanto", de: "<cite>Cantare il Natale</cite>, Kinderchor Nova Artistudium und Coro Sudcontrocanto"}
     - {anno: "2000", testo: "<cite>Appunti di viaggio</cite>, Coro Sudcontrocanto"}
-    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, 5 CD, Roma"}
-    - {anno: "", testo: "<cite>Nella gioia della fede</cite>, canti per la preghiera dei giovani"}
-    - {anno: "", testo: "<cite>Inni GMG</cite>"}
+    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, 5 CD, Roma", en: "<cite>Viaggio sonoro</cite>, 5 CDs, Rome", fr: "<cite>Viaggio sonoro</cite>, 5 CD, Rome", de: "<cite>Viaggio sonoro</cite>, 5 CDs, Rom"}
+    - {anno: "", testo: "<cite>Nella gioia della fede</cite>, canti per la preghiera dei giovani", en: "<cite>Nella gioia della fede</cite>, songs for young people’s prayer", fr: "<cite>Nella gioia della fede</cite>, chants pour la prière des jeunes", de: "<cite>Nella gioia della fede</cite>, Gesänge für das Gebet der Jugend"}
+    - {anno: "", testo: "<cite>Inni GMG</cite>", en: "<cite>Inni GMG</cite>, World Youth Day anthems", fr: "<cite>Inni GMG</cite>, hymnes des Journées mondiales de la jeunesse", de: "<cite>Inni GMG</cite>, Hymnen der Weltjugendtage"}
 - titolo: Libri e saggi
+  en: Books and essays
+  fr: Livres et essais
+  de: Bücher und Aufsätze
   voci:
-    - {anno: "2007", testo: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Roma"}
+    - {anno: "2007", testo: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Roma", en: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Rome", fr: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Rome", de: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Rom"}
     - {anno: "1988", testo: "<cite>Per una storia della Banda. Ricerca sull’attività bandistica in Terra di Bari</cite>, Bari"}
-    - {anno: "1981", testo: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, in “Amministrazione e politica”, anno XV, n. 4/5"}
-    - {anno: "1979", testo: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, atti del seminario “Cultura e società a Bitonto nel XVIII secolo”"}
-    - {anno: "1974", testo: "<cite>La scelta dello strumento</cite>, in “Educazione musicale”, Centro Didattico Nazionale Istruzione Artistica, anno XI, n. 4"}
-    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, metodo di educazione al suono e alla musica nella scuola elementare in 5 volumi e CD, Edizioni Paoline, Roma"}
+    - {anno: "1981", testo: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, in “Amministrazione e politica”, anno XV, n. 4/5", en: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, in “Amministrazione e politica”, vol. XV, no. 4/5", fr: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, dans « Amministrazione e politica », XVe année, n° 4/5", de: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, in „Amministrazione e politica“, Jg. XV, Nr. 4/5"}
+    - {anno: "1979", testo: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, atti del seminario “Cultura e società a Bitonto nel XVIII secolo”", en: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, proceedings of the seminar “Cultura e società a Bitonto nel XVIII secolo”", fr: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, actes du séminaire « Cultura e società a Bitonto nel XVIII secolo »", de: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, Akten des Seminars „Cultura e società a Bitonto nel XVIII secolo“"}
+    - {anno: "1974", testo: "<cite>La scelta dello strumento</cite>, in “Educazione musicale”, Centro Didattico Nazionale Istruzione Artistica, anno XI, n. 4", en: "<cite>La scelta dello strumento</cite>, in “Educazione musicale”, Centro Didattico Nazionale Istruzione Artistica, vol. XI, no. 4", fr: "<cite>La scelta dello strumento</cite>, dans « Educazione musicale », Centro Didattico Nazionale Istruzione Artistica, XIe année, n° 4", de: "<cite>La scelta dello strumento</cite>, in „Educazione musicale“, Centro Didattico Nazionale Istruzione Artistica, Jg. XI, Nr. 4"}
+    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, metodo di educazione al suono e alla musica nella scuola elementare in 5 volumi e CD, Edizioni Paoline, Roma", en: "<cite>Viaggio sonoro</cite>, sound and music teaching method for primary schools in 5 volumes with CDs, Edizioni Paoline, Rome", fr: "<cite>Viaggio sonoro</cite>, méthode d’éducation au son et à la musique pour l’école primaire en 5 volumes et CD, Edizioni Paoline, Rome", de: "<cite>Viaggio sonoro</cite>, Lehrwerk zur Klang- und Musikerziehung in der Grundschule in 5 Bänden mit CDs, Edizioni Paoline, Rom"}

@@ -1,10 +1,10 @@
 premi:
-  - {anno: "2009", titolo: "Premio del pubblico “F. Caracciolo”", dove: "Concorso di composizione della Comunità Luterana, Napoli"}
-  - {anno: "2001", titolo: "Menzione d’onore", dove: "Concorso di composizione corale delle Canarie, Spagna"}
-  - {anno: "1995", titolo: "Primo premio", dove: "Concorso nazionale di composizione corale, Trieste"}
-  - {anno: "1987", titolo: "Terzo premio", dove: "Concorso nazionale di composizione corale, Bari"}
+  - {anno: "2009", titolo: "Premio del pubblico “F. Caracciolo”", dove: "Concorso di composizione della Comunità Luterana, Napoli", en: "“F. Caracciolo” audience prize", fr: "Prix du public « F. Caracciolo »", de: "Publikumspreis „F. Caracciolo“", dove_en: "Composition competition of the Lutheran Community, Naples", dove_fr: "Concours de composition de la Communauté luthérienne, Naples", dove_de: "Kompositionswettbewerb der Lutherischen Gemeinde, Neapel"}
+  - {anno: "2001", titolo: "Menzione d’onore", dove: "Concorso di composizione corale delle Canarie, Spagna", en: "Honourable mention", fr: "Mention d’honneur", de: "Ehrenvolle Erwähnung", dove_en: "Canary Islands choral composition competition, Spain", dove_fr: "Concours de composition chorale des Canaries, Espagne", dove_de: "Wettbewerb für Chorkomposition der Kanarischen Inseln, Spanien"}
+  - {anno: "1995", titolo: "Primo premio", dove: "Concorso nazionale di composizione corale, Trieste", en: "First prize", fr: "Premier prix", de: "Erster Preis", dove_en: "National choral composition competition, Trieste", dove_fr: "Concours national de composition chorale, Trieste", dove_de: "Nationaler Wettbewerb für Chorkomposition, Triest"}
+  - {anno: "1987", titolo: "Terzo premio", dove: "Concorso nazionale di composizione corale, Bari", en: "Third prize", fr: "Troisième prix", de: "Dritter Preis", dove_en: "National choral composition competition, Bari", dove_fr: "Concours national de composition chorale, Bari", dove_de: "Nationaler Wettbewerb für Chorkomposition, Bari"}
 segnalazioni:
-  - {anno: "2015", testo: "Concorso di composizione “Aleardi Parisi Pettena”, Associazione regionale Cori Valle d’Aosta"}
-  - {anno: "2008", testo: "Concorso di composizione “L’uccellin grifone”, Sommariva Bosco (CN)"}
-  - {anno: "1998", testo: "Concorso nazionale di composizione di musica sacra, Abbazia di Villanova"}
-  - {anno: "1997", testo: "Concorso nazionale “Aureliano”, Roma"}
+  - {anno: "2015", testo: "Concorso di composizione “Aleardi Parisi Pettena”, Associazione regionale Cori Valle d’Aosta", en: "“Aleardi Parisi Pettena” composition competition, Aosta Valley regional choral association", fr: "Concours de composition « Aleardi Parisi Pettena », Association régionale des chœurs de la Vallée d’Aoste", de: "Kompositionswettbewerb „Aleardi Parisi Pettena“, Chorverband des Aostatals"}
+  - {anno: "2008", testo: "Concorso di composizione “L’uccellin grifone”, Sommariva Bosco (CN)", en: "“L’uccellin grifone” composition competition, Sommariva Bosco (Cuneo)", fr: "Concours de composition « L’uccellin grifone », Sommariva Bosco (Coni)", de: "Kompositionswettbewerb „L’uccellin grifone“, Sommariva Bosco (Cuneo)"}
+  - {anno: "1998", testo: "Concorso nazionale di composizione di musica sacra, Abbazia di Villanova", en: "National competition for sacred music composition, Villanova Abbey", fr: "Concours national de composition de musique sacrée, abbaye de Villanova", de: "Nationaler Wettbewerb für geistliche Komposition, Abtei Villanova"}
+  - {anno: "1997", testo: "Concorso nazionale “Aureliano”, Roma", en: "“Aureliano” national competition, Rome", fr: "Concours national « Aureliano », Rome", de: "Nationaler Wettbewerb „Aureliano“, Rom"}

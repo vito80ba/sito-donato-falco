@@ -1,0 +1,4 @@
+- {codice: it, percorso: "", nome: Italiano, locale: it_IT}
+- {codice: en, percorso: "en/", nome: English, locale: en_GB}
+- {codice: fr, percorso: "fr/", nome: Français, locale: fr_FR}
+- {codice: de, percorso: "de/", nome: Deutsch, locale: de_DE}
