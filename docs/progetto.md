@@ -1,5 +1,7 @@
 # Rifacimento di donatofalco.it (22 dicembre 2026)
 
+Storia e ragioni delle scelte. Per lavorare sul sito parti da `README.md` e `AGENTS.md`.
+
 **Perché**: il sito era datato e nascondeva la cosa più interessante, la musica.
 
 **Obiettivi**: pagina unica che apre sull'ascolto del brano premiato; curriculum completo ma leggibile; buona resa su telefono; stesso dominio, vecchi indirizzi validi; contenuti in file semplici.

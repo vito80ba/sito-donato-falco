@@ -1,4 +1,4 @@
 title: Donato Falco
 description: Direttore d'orchestra e di coro, compositore. Bari.
 url: https://www.donatofalco.it
-exclude: [README.md, docs, Gemfile, Gemfile.lock]
+exclude: [README.md, AGENTS.md, docs, strumenti, Gemfile, Gemfile.lock]
