@@ -1,0 +1,22 @@
+- titolo: Musica
+  voci:
+    - {anno: "2006", testo: "<cite>Gloria</cite> per assemblea liturgica, coro misto e organo, EurArte"}
+    - {anno: "2005", testo: "<cite>Regina caeli</cite> per coro misto e organo, EurArte"}
+    - {anno: "2002", testo: "<cite>Ottava fuga</cite> per coro di voci bianche, Pizzicato"}
+    - {anno: "", testo: "Canti per la liturgia in “La Vita in Cristo e nella Chiesa”, Roma"}
+- titolo: Dischi
+  voci:
+    - {anno: "2007", testo: "<cite>Vi aspetto</cite>, raccolta di canti per la celebrazione eucaristica del 2 settembre"}
+    - {anno: "2006", testo: "<cite>Cantare il Natale</cite>, Coro di voci bianche Nova Artistudium e Coro Sudcontrocanto"}
+    - {anno: "2000", testo: "<cite>Appunti di viaggio</cite>, Coro Sudcontrocanto"}
+    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, 5 CD, Roma"}
+    - {anno: "", testo: "<cite>Nella gioia della fede</cite>, canti per la preghiera dei giovani"}
+    - {anno: "", testo: "<cite>Inni GMG</cite>"}
+- titolo: Libri e saggi
+  voci:
+    - {anno: "2007", testo: "<cite>La musica di Mozart: una riflessione sulla musica liturgica del nostro tempo</cite>, Roma"}
+    - {anno: "1988", testo: "<cite>Per una storia della Banda. Ricerca sull’attività bandistica in Terra di Bari</cite>, Bari"}
+    - {anno: "1981", testo: "<cite>Il Conservatorio “N. Piccinni” di Bari: aspetti socio-culturali di un Istituto d’istruzione artistica</cite>, in “Amministrazione e politica”, anno XV, n. 4/5"}
+    - {anno: "1979", testo: "<cite>Alcuni esempi di pratica musicale a Bitonto nel XVIII secolo</cite>, atti del seminario “Cultura e società a Bitonto nel XVIII secolo”"}
+    - {anno: "1974", testo: "<cite>La scelta dello strumento</cite>, in “Educazione musicale”, Centro Didattico Nazionale Istruzione Artistica, anno XI, n. 4"}
+    - {anno: "", testo: "<cite>Viaggio sonoro</cite>, metodo di educazione al suono e alla musica nella scuola elementare in 5 volumi e CD, Edizioni Paoline, Roma"}

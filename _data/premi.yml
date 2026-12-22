@@ -1,0 +1,10 @@
+premi:
+  - {anno: "2009", titolo: "Premio del pubblico “F. Caracciolo”", dove: "Concorso di composizione della Comunità Luterana, Napoli"}
+  - {anno: "2001", titolo: "Menzione d’onore", dove: "Concorso di composizione corale delle Canarie, Spagna"}
+  - {anno: "1995", titolo: "Primo premio", dove: "Concorso nazionale di composizione corale, Trieste"}
+  - {anno: "1987", titolo: "Terzo premio", dove: "Concorso nazionale di composizione corale, Bari"}
+segnalazioni:
+  - {anno: "2015", testo: "Concorso di composizione “Aleardi Parisi Pettena”, Associazione regionale Cori Valle d’Aosta"}
+  - {anno: "2008", testo: "Concorso di composizione “L’uccellin grifone”, Sommariva Bosco (CN)"}
+  - {anno: "1998", testo: "Concorso nazionale di composizione di musica sacra, Abbazia di Villanova"}
+  - {anno: "1997", testo: "Concorso nazionale “Aureliano”, Roma"}
