@@ -1,0 +1,172 @@
+{% assign l = page.lingua %}{% assign t = site.data.testi[l] %}{% assign r = page.radice %}
+<a class="salta" href="#biografia">{{ t.salta }}</a>
+<header class="testata">
+  <a class="marchio" href="#inizio">Donato Falco</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">{{ t.menu }}</button>
+  <nav id="nav" aria-label="{{ t.sezioni }}">
+{% for v in t.nav %}    <a href="#{{ v[0] }}">{{ v[1] }}</a>
+{% endfor %}  </nav>
+  <nav class="lingue" aria-label="{{ t.lingua }}">
+{% for g in site.data.lingue %}    <a href="{{ r }}{{ g.percorso }}{% if r == "" and g.percorso == "" %}./{% endif %}" lang="{{ g.codice }}" hreflang="{{ g.codice }}" title="{{ g.nome }}" aria-label="{{ g.nome }}"{% if g.codice == l %} aria-current="true"{% endif %}>{{ g.codice | upcase }}</a>
+{% endfor %}  </nav>
+</header>
+
+<main>
+<section class="apertura" id="inizio">
+  <div class="nome">
+    <h1>Donato Falco</h1>
+    <p>{{ t.ruolo }}</p>
+  </div>
+  <figure>
+    <img src="{{ r }}assets/img/anima-mundi-coro.jpg" width="1000" height="668" alt="{{ t.alt_coro }}" fetchpriority="high">
+  </figure>
+
+  <div class="ascolto" id="ascolta" data-play="{{ t.play }}" data-pausa="{{ t.pausa }}" data-di="{{ t.di }}">
+    <button class="play" type="button" aria-label="{{ t.play }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pausa" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg>
+    </button>
+    <div class="brano">
+      <h2 lang="la">Salve, Mater misericordiae</h2>
+      <p>{{ t.premio_brano }}</p>
+    </div>
+    <p class="altrove">{{ t.altrove }}
+      <a href="https://open.spotify.com/artist/44JltlFvnumEBCiFlvUCPc">Spotify</a>,
+      <a href="https://music.apple.com/it/artist/donato-falco/463824586">Apple Music</a> {{ t.e }}
+      <a href="https://www.deezer.com/artist/1423180">Deezer</a></p>
+    <div class="canne">
+      <svg viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><g id="canne">
+{% include onda.svg %}
+      </g></svg>
+      <svg class="suonate" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><use href="#canne"/></svg>
+      <input class="cursore" type="range" min="0" max="684" value="0" step="1" aria-label="{{ t.posizione }}">
+    </div>
+    <p class="tempi"><span class="ora">0:00</span><span>11:24</span></p>
+    <p class="errore" role="status" hidden>{{ t.errore }} <a href="{{ r }}risorse/mp3/Salve-mater-misericordiae.mp3">{{ t.errore_link }}</a>.</p>
+    <audio preload="none" src="{{ r }}risorse/mp3/Salve-mater-misericordiae.mp3"></audio>
+  </div>
+</section>
+
+<section class="biografia" id="biografia">
+  <img class="ritratto" src="{{ r }}assets/img/donato-falco.jpg" width="1000" height="1333" loading="lazy" alt="{{ t.alt_ritratto }}">
+  <div class="testo">
+    <h2>{{ t.nav.biografia }}</h2>
+{% for p in t.bio %}    <p{% if forloop.first %} class="grande"{% endif %}>{{ p }}</p>
+{% endfor %}  </div>
+  <div class="studi">
+    <div>
+      <h3>{{ t.titoli_studio }}</h3>
+      <dl>
+{% for v in t.studi %}        <dt>{{ v[0] }}</dt><dd>{{ v[1] }}</dd>
+{% endfor %}      </dl>
+    </div>
+    <div>
+      <h3>{{ t.seminari }}</h3>
+      <dl>
+        <dt>Leonard Bernstein</dt><dd>Accademia Nazionale di Santa Cecilia, Roma</dd>
+        <dt>Jorma Panula</dt><dd>I Pomeriggi Musicali, Milano</dd>
+        <dt>Marcel Couraud</dt><dd>Accademia Musicale Pescarese, Pescara</dd>
+        <dt>Georgi Robev</dt><dd>Scuola di Musica di Fiesole</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="premi" id="premi">
+  <h2>{{ t.nav.premi }}</h2>
+  <div class="pisa">
+    <img src="{{ r }}assets/img/anima-mundi-premiazione.jpg" width="1000" height="668" loading="lazy" alt="{{ t.alt_premio }}">
+    <div>
+      <h3>{{ t.pisa_titolo }}</h3>
+{% for p in t.pisa %}      <p>{{ p }}</p>
+{% endfor %}
+      <p><a href="https://www.opapisa.it/eventi/anima-mundi/anima-mundi-ix-concorso-internazionale-di-composizione-sacra-il-vincitore/">{{ t.pisa_link }}</a></p>
+    </div>
+  </div>
+  <ol class="albo">
+{% assign ld = "dove_" | append: l %}{% for p in site.data.premi.premi %}    <li><span class="anno">{{ p.anno }}</span><strong>{{ p[l] | default: p.titolo }}</strong><span>{{ p[ld] | default: p.dove }}</span></li>
+{% endfor %}  </ol>
+  <h3>{{ t.segnalazioni }}</h3>
+  {% include voci.html voci=site.data.premi.segnalazioni %}
+</section>
+
+<section class="repertorio" id="repertorio">
+  <h2>{{ t.repertorio }}</h2>
+  <div class="filtri" role="group" aria-label="{{ t.filtra }}" hidden>
+    <button type="button" data-tipo="" aria-pressed="true">{{ t.filtri[0] }}</button>
+    <button type="button" data-tipo="s" aria-pressed="false">{{ t.filtri[1] }}</button>
+    <button type="button" data-tipo="c" aria-pressed="false">{{ t.filtri[2] }}</button>
+    <button type="button" data-tipo="m" aria-pressed="false">{{ t.filtri[3] }}</button>
+  </div>
+  <p class="conta" role="status" data-testo="{{ t.conta }}"></p>
+  <div class="autori">
+{% for a in site.data.repertorio %}    <div class="autore">
+      <h3>{{ a[l] | default: a.autore }}{% if a.nome %} <span>{{ a.nome }}</span>{% endif %}</h3>
+      <ul>
+{% for o in a.opere %}        <li data-tipo="{{ o.tipo }}">{{ o[l] | default: o.titolo }}{% if o.tipo == "m" %} <small>{{ t.maestro }}</small>{% endif %}</li>
+{% endfor %}      </ul>
+    </div>
+{% endfor %}  </div>
+</section>
+
+<section class="attivita" id="attivita">
+  <h2>{{ t.nav.attivita }}</h2>
+  <div>
+{% for g in site.data.attivita %}  <details{% if forloop.first %} open{% endif %}>
+    <summary>{{ g[l] | default: g.titolo }}</summary>
+    {% include voci.html voci=g.voci %}
+  </details>
+{% endfor %}  </div>
+</section>
+
+<section class="pubblicazioni" id="pubblicazioni">
+  <h2>{{ t.nav.pubblicazioni }}</h2>
+{% for g in site.data.pubblicazioni %}  <div class="gruppo">
+    <h3>{{ g[l] | default: g.titolo }}</h3>
+    {% include voci.html voci=g.voci %}
+  </div>
+{% endfor %}</section>
+
+<section class="spartiti" id="spartiti">
+  <div class="testo">
+    <h2>{{ t.spartiti }}</h2>
+    <p>{{ t.spartiti_testo }} <a href="mailto:dfalco49@gmail.com">{{ t.scrivi }} dfalco49@gmail.com</a>.</p>
+  </div>
+  <a class="foglio" href="{{ r }}risorse/pdf/Donato-Falco-Dove-carita.pdf">
+    <img src="{{ r }}assets/img/dove-carita.jpg" width="760" height="1072" loading="lazy" alt="">
+    <strong>Dov’è carità</strong>
+    <span>{{ t.carita_nota }}</span>
+  </a>
+  <a class="foglio" href="{{ r }}risorse/pdf/Donato-Falco-Alleluja-Se-uno-mi-ama-Ed-Paoline-2008.pdf">
+    <img src="{{ r }}assets/img/alleluia.jpg" width="760" height="1072" loading="lazy" alt="">
+    <strong>Alleluia, Se uno mi ama</strong>
+    <span>{{ t.alleluia_nota }}</span>
+  </a>
+</section>
+
+<section class="immagini" id="immagini">
+  <h2>{{ t.nav.immagini }}</h2>
+  <div class="galleria">
+{% for i in site.data.immagini %}    <figure>
+      <a href="{{ r }}risorse/immagini/{{ i.file }}.jpeg"><img src="{{ r }}assets/img/{{ i.file }}.jpg" width="1000" height="668" loading="lazy" alt="{{ i[l] | default: i.testo }}"></a>
+      <figcaption>{{ i[l] | default: i.testo }}</figcaption>
+    </figure>
+{% endfor %}  </div>
+</section>
+</main>
+
+<footer class="contatti" id="contatti">
+  <h2>{{ t.nav.contatti }}</h2>
+  <p class="posta"><a href="mailto:dfalco49@gmail.com">dfalco49@gmail.com</a></p>
+  <p class="firma">{{ t.firma }}</p>
+  <p>© {{ site.time | date: "%Y" }} Donato Falco. {{ t.diritti }}</p>
+</footer>
+
+<div class="barra" hidden>
+  <button class="play" type="button" aria-label="{{ t.pausa }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pausa" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+  <a href="#ascolta">Salve, Mater misericordiae</a>
+  <span class="ora">0:00</span>
+  <i class="filo" aria-hidden="true"></i>
+</div>
+
+<dialog class="lente" aria-label="{{ t.lente }}"><img alt=""><p></p><button type="button">{{ t.chiudi }}</button></dialog>
+<script src="{{ r }}assets/js/sito.js"></script>

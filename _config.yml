@@ -1,36 +1,4 @@
-# Dependencies
-markdown:         kramdown
-highlighter:      rouge
-
-# Setup
-title:            'Donato Falco'
-tagline:          'Donato Falco'
-description:      'Direttore e compositore'
-url:              https://www.donatofalco.it
-lang:             'it_IT'
-google_analytics: 'UA-57955958-4'
-#baseurl:          '/donatofalco'
-                  # the optional subpath of your site, e.g. "/blog"
-                  # NB: This applies to all pages in your Jekyll site.
-                  # If you want to move just the blog index pages but keep
-                  # other pages at root, see the paginate_path and
-                  # sidebar_blog_link below.
-
-
-
-paginate:         5
-# paginate_path:    '/page:num'
-                    # Or '/blog/page:num' if you want to move your index pages
-
-plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-seo-tag
-
-# Sidebar link settings
-sidebar_home_link:  true
-# sidebar_blog_link:  '/blog'   # By default, your home page is your blog
-                                # page. If you change your paginate_path,
-                                # set this to the root of the paginate_path
-                                # to enable a separate blog link.
+title: Donato Falco
+description: Direttore d'orchestra e di coro, compositore. Bari.
+url: https://www.donatofalco.it
+exclude: [README.md, AGENTS.md, docs, strumenti, Gemfile, Gemfile.lock]

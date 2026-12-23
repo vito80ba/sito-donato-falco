@@ -1,168 +1,68 @@
-# Hydeout
+# donatofalco.it
 
-Hydeout updates the original [Hyde](https://github.com/poole/hyde)
-theme for [Jekyll](http://jekyllrb.com) 3.x and adds new functionality.
+Sito di Donato Falco, direttore e compositore di Bari: [www.donatofalco.it](https://www.donatofalco.it/).
 
-![Desktop](/_screenshots/1.png?raw=true)
-<img alt="Mobile home page" src="/_screenshots/2.png?raw=true" width="300px" />
-<img alt="Mobile post page" src="/_screenshots/3.png?raw=true" width="300px" />
+Una pagina unica in quattro lingue (`/`, `/en/`, `/fr/`, `/de/`) che si apre sull'ascolto di "Salve, Mater misericordiae". È fatta con Jekyll, senza plugin, e pubblicata con GitHub Pages.
 
-### Usage
+## Modificare i contenuti
 
-Hydeout is available as the `jekyll-theme-hydeout` Ruby Gem.
-Add `gem "jekyll-theme-hydeout", "~> 3.4"` to your Gemfile and run
-`bundle install`.
+Quasi tutto si cambia nei file di `_data/`, anche dal sito di GitHub (matita "Edit").
 
-If you're installing on Github pages, you may also have to add
-`remote_theme: fongandrew/hydeout` to your `_config.yml`. [See the Github
-instructions for more details.](https://help.github.com/articles/adding-a-jekyll-theme-to-your-github-pages-site/)
+| Cosa | Dove |
+| --- | --- |
+| Biografia, studi, testo su Anima Mundi, menu, pulsanti | `_data/testi.yml` |
+| Repertorio | `_data/repertorio.yml` |
+| Altri premi e segnalazioni | `_data/premi.yml` |
+| Concerti, festival, incarichi, giurie, didattica | `_data/attivita.yml` |
+| Musica, dischi, libri e saggi | `_data/pubblicazioni.yml` |
+| Galleria | `_data/immagini.yml` |
+| Spartiti, seminari di direzione, email, link a Spotify e simili | `_includes/pagina.html` |
+| Titolo e descrizione per Google | `index.html`, `en/index.html`, `fr/index.html`, `de/index.html` |
 
-Hydeout uses pagination, so if you have an `index.md`, you'll need to swap
-it with an `index.html` that uses the `index` layout:
+### Aggiungere una voce
 
-```
----
-layout: index
-title: Home
----
-```
+Copia una riga vicina e cambiala, mantenendo rientri e virgolette. Per esempio, in `attivita.yml`:
 
-You'll also need to add a setting to `_config.yml` telling Jekyll how many posts
-to include per page (e.g. `paginate: 5`).
-
-### Keep It Simple
-
-In keeping with the original Hyde theme, Hydeout aims to keep the overall
-design lightweight and plugin-free. JavaScript is currently limited only
-to Disqus and Google Analytics (and is only loaded if you provide configuration
-variables).
-
-Hydeout makes heavy use of Flexbox in its CSS. If Flexbox is not available,
-the CSS degrades into a single column layout.
-
-### Customization
-
-Hydeout replaces Hyde's class-based theming with the use
-of the following SASS variables:
-
-```scss
-$sidebar-bg-color: #202020 !default;
-$sidebar-fg-color: white !default;
-$sidebar-sticky: true !default;
-$layout-reverse: false !default;
-$link-color: #268bd2 !default;
+```yaml
+    - {anno: "2027", testo: "Testo in italiano", en: "English text", fr: "Texte français", de: "Deutscher Text"}
 ```
 
-To override these variables, create your own `assets/css/main.scss` file.
-Define your own variables, then import in Hydeout's SCSS, like so:
+Le traduzioni sono facoltative: se ne manca una, in quella lingua compare l'italiano. Le voci appaiono nell'ordine del file, dalla più recente.
 
-```scss
----
-# Jekyll needs front matter for SCSS files
----
+Nel repertorio gli autori sono in ordine alfabetico e `tipo` indica il filtro: `s` sinfonico e cameristico, `c` sinfonico-corale, `m` maestro del coro.
 
-$sidebar-bg-color: #ac4142;
-$link-color: #ac4142;
-$sidebar-sticky: false;
-@import "hydeout";
+### Aggiungere una foto
+
+1. Metti l'originale in `risorse/immagini/nome.jpeg`.
+2. Metti una copia larga circa 1000 pixel in `assets/img/nome.jpg`.
+3. Aggiungi una riga in `_data/immagini.yml` con `file: nome`, senza estensione.
+
+### Aggiungere uno spartito
+
+1. Metti il PDF in `risorse/pdf/`.
+2. Metti un'immagine della prima pagina in `assets/img/`, larga 760 pixel.
+3. In `_includes/pagina.html` copia uno dei blocchi `<a class="foglio">`.
+4. Aggiungi la nota sotto il titolo in `_data/testi.yml`, nelle quattro lingue.
+
+## Pubblicare
+
+Ogni modifica che arriva su `master` va online da sola, di solito in un paio di minuti.
+
+Per andare sul sicuro, lavora su un ramo e apri una pull request: GitHub controlla che il sito si compili, senza pubblicarlo. Se il controllo è verde, il merge lo mette online. Il pulsante "Revert" della pull request prepara il ritorno alla versione precedente.
+
+## Vedere il sito sul proprio computer
+
+Con Ruby installato:
+
+```sh
+gem install jekyll -v 3.10.0
+jekyll serve
 ```
 
-See the [_variables](_sass/hydeout/_variables.scss) file for other variables
-you can override.
+Poi apri <http://localhost:4000>. Se manca `webrick`, installalo con `gem install webrick`.
 
-You can see the full set of partials you can replace in the
-[`_includes`](_includes) folder, but there are a few worth noting:
+## Per chi sviluppa
 
-* `_includes/copyright.html` - Insert your own copyright here.
+Struttura, regole e verifiche sono in [AGENTS.md](AGENTS.md). Le ragioni delle scelte sono in [docs/progetto.md](docs/progetto.md).
 
-* `_includes/custom-head.html` - Insert custom head tags (e.g. to load your
-  own stylesheets)
-
-* `_includes/custom-foot.html` - Insert custom elements at the end of the
-  body (e.g. for custom JS)
-
-* `_includes/custom-nav-links.html` - Additional nav links to insert at the
-  end of the list of links in the sidebar.
-
-  Pro-tip: The `nav`s in the sidebar are flexboxes. Use the `order` property
-  to order your links.
-
-* `_includes/custom-icon-links.html`- Additional icon links to insert at the
-  end of the icon links at the bottom of the sidebar. You can use the `order`
-  property to re-order.
-
-* `_includes/favicons.html` - Replace references to `favicon.ico` and
-  `favicon.png` with your own favicons references.
-
-* `_includes/font-includes.html` - The Abril Fatface font used for the site
-  title is loaded here. If you're overriding that font in the CSS, be sure
-  to also remove the font load reference here.
-
-### New Features
-
-* Hydeout adds a new tags page (accessible in the sidebar). Just create a
-  new page with the tags layout:
-
-  ```
-  ---
-  layout: tags
-  title: Tags
-  ---
-  ```
-
-* Hydeout adds a new "category" layout for dedicated category pages.
-  Category pages are automatically added to the sidebar. All other pages
-  must have `sidebar_link: true` in their front matter to show up in
-  the sidebar. To create a category page, use the `category` layout"
-
-  ```
-  ---
-  layout: category
-  title: My Category
-  ---
-
-  Description of "My Category"
-  ```
-
-* You can control how pages are sorted by using the `sidebar_sort_order`
-  parameter in the front matter. This works for both category and non-category
-  pages, although non-category pages will always come first. Take a look at
-  [`_includes/sidebar-nav-links.html`](./_includes/sidebar-nav-links.html) if
-  you want to customize this behavior.
-
-  ```
-  ---
-  layout: page
-  title: My page
-  sidebar_sort_order: 123
-  ---
-
-  Some content.
-  ```
-
-* A simple redirect-to-Google search is available. Just create a page with
-  the `search` layout.
-
-  ```
-  ---
-  layout: search
-  title: Google Search
-  ---
-  ```
-
-* Disqus integration is ready out of the box. Just add the following to
-  your config file:
-
-  ```yaml
-  disqus:
-    shortname: my-disqus-shortname
-  ```
-
-  If you don't want Disqus or want to use something else, override
-  `comments.html`.
-
-* For Google Analytics support, define a `google_analytics` variable with
-  your property ID in your config file.
-
-There's also a bunch of minor tweaks and adjustments throughout the
-theme. Hope this works for you!
+I contenuti testuali e musicali sono coperti dal diritto d'autore.

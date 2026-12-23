@@ -1,0 +1,124 @@
+# Italiano in autore e titolo; en, fr, de facoltativi: se mancano vale l’italiano
+# tipo: s = sinfonico e cameristico, c = sinfonico-corale, m = maestro del coro
+- autore: Albinoni-Giazotto
+  opere:
+    - {tipo: s, titolo: "Adagio in Sol minore per archi e organo", en: "Adagio in G minor for strings and organ", fr: "Adagio en sol mineur pour cordes et orgue", de: "Adagio g-Moll für Streicher und Orgel"}
+- autore: Bacalov
+  opere:
+    - {tipo: m, titolo: "Misa Tango"}
+- autore: Bach
+  nome: J. S.
+  opere:
+    - {tipo: s, titolo: "Suite in Si minore BWV 1067 per flauto, archi e b.c.", en: "Suite in B minor BWV 1067 for flute, strings and continuo", fr: "Suite en si mineur BWV 1067 pour flûte, cordes et basse continue", de: "Suite h-Moll BWV 1067 für Flöte, Streicher und Basso continuo"}
+    - {tipo: c, titolo: "Gloria in excelsis Deo BWV 191, cantata per soli, coro e orchestra", en: "Gloria in excelsis Deo BWV 191, cantata for soloists, choir and orchestra", fr: "Gloria in excelsis Deo BWV 191, cantate pour solistes, chœur et orchestre", de: "Gloria in excelsis Deo BWV 191, Kantate für Soli, Chor und Orchester"}
+    - {tipo: c, titolo: "Magnificat per soli, coro e orchestra", en: "Magnificat for soloists, choir and orchestra", fr: "Magnificat pour solistes, chœur et orchestre", de: "Magnificat für Soli, Chor und Orchester"}
+- autore: Beethoven
+  opere:
+    - {tipo: m, titolo: "Fantasia op. 80 per pianoforte e orchestra", en: "Fantasia op. 80 for piano and orchestra", fr: "Fantaisie op. 80 pour piano et orchestre", de: "Fantasie op. 80 für Klavier und Orchester"}
+- autore: Britten
+  nome: B.
+  opere:
+    - {tipo: c, titolo: "The Little Sweep (Il piccolo spazzacamino)", en: "The Little Sweep", fr: "The Little Sweep (Le Petit Ramoneur)", de: "The Little Sweep (Der kleine Schornsteinfeger)"}
+- autore: Cimarosa
+  nome: D.
+  opere:
+    - {tipo: c, titolo: "Magnificat per coro e orchestra", en: "Magnificat for choir and orchestra", fr: "Magnificat pour chœur et orchestre", de: "Magnificat für Chor und Orchester"}
+- autore: De André
+  nome: F.
+  opere:
+    - {tipo: c, titolo: "La buona novella"}
+- autore: Falco
+  nome: D.
+  opere:
+    - {tipo: c, titolo: "L’asino e le cicale, favola musicale tratta da Esopo", en: "L’asino e le cicale (The Donkey and the Cicadas), musical fable after Aesop", fr: "L’asino e le cicale (L’Âne et les Cigales), fable musicale d’après Ésope", de: "L’asino e le cicale (Der Esel und die Zikaden), musikalische Fabel nach Äsop"}
+- autore: Händel
+  en: Handel
+  nome: G. F.
+  opere:
+    - {tipo: c, titolo: "The Messiah, cori e arie", en: "Messiah, choruses and arias", fr: "Le Messie, chœurs et airs", de: "Der Messias, Chöre und Arien"}
+- autore: Haydn
+  nome: F. J.
+  opere:
+    - {tipo: s, titolo: "Die sieben letzten Worte unseres Erlösers am Kreuze (Le ultime sette parole di Cristo sulla croce)", en: "Die sieben letzten Worte unseres Erlösers am Kreuze (The Seven Last Words of Our Saviour on the Cross)", fr: "Die sieben letzten Worte unseres Erlösers am Kreuze (Les Sept Dernières Paroles du Christ en croix)", de: "Die sieben letzten Worte unseres Erlösers am Kreuze"}
+    - {tipo: s, titolo: "Sinfonia n. 44 in Mi min. “Trauer”", en: "Symphony No. 44 in E minor “Trauer”", fr: "Symphonie n° 44 en mi mineur « Funèbre »", de: "Sinfonie Nr. 44 e-Moll „Trauer“"}
+    - {tipo: s, titolo: "Sinfonia n. 85 in Si bem. “La Reine”", en: "Symphony No. 85 in B-flat “La Reine”", fr: "Symphonie n° 85 en si bémol « La Reine »", de: "Sinfonie Nr. 85 B-Dur „La Reine“"}
+    - {tipo: c, titolo: "Te Deum per coro e orchestra", en: "Te Deum for choir and orchestra", fr: "Te Deum pour chœur et orchestre", de: "Te Deum für Chor und Orchester"}
+- autore: Hazon
+  nome: R.
+  opere:
+    - {tipo: c, titolo: "La Teresina, opera per ragazzi", en: "La Teresina, children’s opera", fr: "La Teresina, opéra pour enfants", de: "La Teresina, Kinderoper"}
+- autore: La Rotella
+  nome: P.
+  opere:
+    - {tipo: s, titolo: "Preghiera alla Vergine per archi", en: "Preghiera alla Vergine (Prayer to the Virgin) for strings", fr: "Preghiera alla Vergine (Prière à la Vierge) pour cordes", de: "Preghiera alla Vergine (Gebet an die Jungfrau) für Streicher"}
+    - {tipo: c, titolo: "Stabat Mater per soli, coro e orchestra", en: "Stabat Mater for soloists, choir and orchestra", fr: "Stabat Mater pour solistes, chœur et orchestre", de: "Stabat Mater für Soli, Chor und Orchester"}
+- autore: Liszt
+  nome: F.
+  opere:
+    - {tipo: c, titolo: "Via Crucis per soli, coro e pianoforte", en: "Via Crucis for soloists, choir and piano", fr: "Via Crucis pour solistes, chœur et piano", de: "Via Crucis für Soli, Chor und Klavier"}
+- autore: Mozart
+  nome: W. A.
+  opere:
+    - {tipo: s, titolo: "Concerto per clarinetto e orchestra K 622", en: "Clarinet Concerto K 622", fr: "Concerto pour clarinette et orchestre K 622", de: "Klarinettenkonzert KV 622"}
+    - {tipo: s, titolo: "Concerto per violino e orchestra in Sol maggiore K 216", en: "Violin Concerto in G major K 216", fr: "Concerto pour violon et orchestre en sol majeur K 216", de: "Violinkonzert G-Dur KV 216"}
+    - {tipo: c, titolo: "Ave verum K 618", de: "Ave verum KV 618"}
+    - {tipo: c, titolo: "Missa K 317 “Krönungsmesse” per soli, coro e orchestra", en: "Mass K 317 “Coronation” for soloists, choir and orchestra", fr: "Messe K 317 « du Couronnement » pour solistes, chœur et orchestre", de: "Messe KV 317 „Krönungsmesse“ für Soli, Chor und Orchester"}
+    - {tipo: c, titolo: "Regina coeli K 276", de: "Regina coeli KV 276"}
+    - {tipo: c, titolo: "Requiem K 626 per soli, coro e pianoforte a 4 mani, versione C. Czerny", en: "Requiem K 626 for soloists, choir and piano four hands, version by C. Czerny", fr: "Requiem K 626 pour solistes, chœur et piano à quatre mains, version de C. Czerny", de: "Requiem KV 626 für Soli, Chor und Klavier zu vier Händen, Fassung von C. Czerny"}
+    - {tipo: m, titolo: "Requiem K 626", de: "Requiem KV 626"}
+    - {tipo: c, titolo: "Vesperae solennes de confessore K 339 per soli, coro e orchestra", en: "Vesperae solennes de confessore K 339 for soloists, choir and orchestra", fr: "Vesperae solennes de confessore K 339 pour solistes, chœur et orchestre", de: "Vesperae solennes de confessore KV 339 für Soli, Chor und Orchester"}
+- autore: Orff
+  nome: C.
+  opere:
+    - {tipo: c, titolo: "Carmina Burana, versione per soli, coro, 2 pianoforti e percussioni", en: "Carmina Burana, version for soloists, choir, two pianos and percussion", fr: "Carmina Burana, version pour solistes, chœur, deux pianos et percussions", de: "Carmina Burana, Fassung für Soli, Chor, zwei Klaviere und Schlagwerk"}
+- autore: Pergolesi
+  opere:
+    - {tipo: m, titolo: "Missa Romana"}
+- autore: Puccini
+  opere:
+    - {tipo: m, titolo: "Suor Angelica"}
+- autore: Rossini
+  nome: G.
+  opere:
+    - {tipo: c, titolo: "Petite Messe Solennelle, versione per soli, coro, pianoforte e harmonium", en: "Petite Messe Solennelle, version for soloists, choir, piano and harmonium", fr: "Petite Messe solennelle, version pour solistes, chœur, piano et harmonium", de: "Petite Messe solennelle, Fassung für Soli, Chor, Klavier und Harmonium"}
+    - {tipo: c, titolo: "Stabat Mater, versione per soli, coro e pianoforte a 4 mani, arr. C. Czerny", en: "Stabat Mater, version for soloists, choir and piano four hands, arr. C. Czerny", fr: "Stabat Mater, version pour solistes, chœur et piano à quatre mains, arr. C. Czerny", de: "Stabat Mater, Fassung für Soli, Chor und Klavier zu vier Händen, Arr. C. Czerny"}
+- autore: Saint-Saëns
+  nome: C.
+  opere:
+    - {tipo: s, titolo: "Il carnevale degli animali", en: "The Carnival of the Animals", fr: "Le Carnaval des animaux", de: "Der Karneval der Tiere"}
+- autore: Satie
+  opere:
+    - {tipo: m, titolo: "Geneviève de Brabant"}
+- autore: Schubert
+  nome: F.
+  opere:
+    - {tipo: s, titolo: "Sinfonia n. 5 in Si bem. magg.", en: "Symphony No. 5 in B-flat major", fr: "Symphonie n° 5 en si bémol majeur", de: "Sinfonie Nr. 5 B-Dur"}
+- autore: Stravinsky
+  opere:
+    - {tipo: m, titolo: "Mass"}
+- autore: Tischhauser
+  opere:
+    - {tipo: s, titolo: "I musicanti di Brema, per quartetto di fiati, pianoforte e voce recitante", en: "The Bremen Town Musicians, for wind quartet, piano and narrator", fr: "Les Musiciens de Brême, pour quatuor à vent, piano et récitant", de: "Die Bremer Stadtmusikanten für Bläserquartett, Klavier und Sprecher"}
+- autore: Torelli
+  opere:
+    - {tipo: s, titolo: "Concerto in Re maggiore per tromba, archi e b.c.", en: "Concerto in D major for trumpet, strings and continuo", fr: "Concerto en ré majeur pour trompette, cordes et basse continue", de: "Konzert D-Dur für Trompete, Streicher und Basso continuo"}
+- autore: Traetta
+  nome: T.
+  opere:
+    - {tipo: c, titolo: "Stabat Mater per soli, coro e orchestra", en: "Stabat Mater for soloists, choir and orchestra", fr: "Stabat Mater pour solistes, chœur et orchestre", de: "Stabat Mater für Soli, Chor und Orchester"}
+- autore: Verdi
+  opere:
+    - {tipo: m, titolo: "Stabat Mater e Te Deum", en: "Stabat Mater and Te Deum", fr: "Stabat Mater et Te Deum", de: "Stabat Mater und Te Deum"}
+- autore: Villa-Lobos
+  opere:
+    - {tipo: m, titolo: "Choros n. 10", en: "Choros No. 10", fr: "Choros n° 10", de: "Choros Nr. 10"}
+    - {tipo: m, titolo: "Magnificat, Alleluia"}
+- autore: Vivaldi
+  nome: A.
+  opere:
+    - {tipo: s, titolo: "Concerto per 2 trombe, archi e b.c.", en: "Concerto for two trumpets, strings and continuo", fr: "Concerto pour deux trompettes, cordes et basse continue", de: "Konzert für zwei Trompeten, Streicher und Basso continuo"}
+    - {tipo: s, titolo: "Concerto per 2 violoncelli, archi e b.c.", en: "Concerto for two cellos, strings and continuo", fr: "Concerto pour deux violoncelles, cordes et basse continue", de: "Konzert für zwei Violoncelli, Streicher und Basso continuo"}
+    - {tipo: s, titolo: "Sinfonia in Si minore per archi e b.c.", en: "Sinfonia in B minor for strings and continuo", fr: "Sinfonia en si mineur pour cordes et basse continue", de: "Sinfonia h-Moll für Streicher und Basso continuo"}
+    - {tipo: c, titolo: "Credo per coro, orchestra e b.c.", en: "Credo for choir, orchestra and continuo", fr: "Credo pour chœur, orchestre et basse continue", de: "Credo für Chor, Orchester und Basso continuo"}
+    - {tipo: c, titolo: "Gloria per soli, coro, orchestra e b.c.", en: "Gloria for soloists, choir, orchestra and continuo", fr: "Gloria pour solistes, chœur, orchestre et basse continue", de: "Gloria für Soli, Chor, Orchester und Basso continuo"}
+    - {tipo: c, titolo: "Magnificat per soli, coro, orchestra e b.c.", en: "Magnificat for soloists, choir, orchestra and continuo", fr: "Magnificat pour solistes, chœur, orchestre et basse continue", de: "Magnificat für Soli, Chor, Orchester und Basso continuo"}
