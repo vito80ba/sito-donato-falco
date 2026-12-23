@@ -48,7 +48,7 @@ GitHub compila con Jekyll 3.10 e Liquid 4: niente sintassi più recente.
 - Restano in originale i titoli di saggi e dischi, in `<cite>`, e i nomi di cori, editori e istituti.
 - Racchiudi i valori YAML fra virgolette doppie: molti contengono virgole o due punti.
 
-Valori già corretti rispetto al vecchio sito e approvati dal proprietario, da non riportare indietro: 1989 (corsi A.I.M.C.), 1974 (*La scelta dello strumento*), K 339 (*Vesperae solennes de confessore*), Edizioni Paoline (*Alleluia*). Il link alla rivista Amadeus è stato tolto perché porta a un sito estraneo.
+Valori già corretti rispetto al vecchio sito e approvati dal proprietario, da non riportare indietro: 1989 (corsi A.I.M.C.), 1974 (*La scelta dello strumento*), K 339 (*Vesperae solennes de confessore*), Edizioni Paoline (*Alleluia*). L’mp3 di *Salve, Mater misericordiae* è accorciato dei primi 4 secondi, vuoti, su richiesta del proprietario. Il link alla rivista Amadeus è stato tolto perché porta a un sito estraneo.
 
 ## Stile
 
@@ -63,7 +63,7 @@ Valori già corretti rispetto al vecchio sito e approvati dal proprietario, da n
 1. Metti l'mp3 in `risorse/mp3/`, senza togliere quello attuale.
 2. Esegui `python3 strumenti/onda.py risorse/mp3/nome.mp3`, che stampa anche la durata.
 3. In `pagina.html` aggiorna titolo (anche nella barra in basso), i due riferimenti all'mp3, `max` del cursore e durata visibile.
-4. In `sito.js` aggiorna `DURATA` e il testo `11:29`.
+4. In `sito.js` aggiorna `DURATA` e il testo `11:24`.
 5. In `testi.yml` aggiorna `play` e `premio_brano`; nelle quattro pagine `index.html` aggiorna `descrizione`.
 
 **Aggiungere una lingua**

@@ -38,9 +38,9 @@
 {% include onda.svg %}
       </g></svg>
       <svg class="suonate" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><use href="#canne"/></svg>
-      <input class="cursore" type="range" min="0" max="688" value="0" step="1" aria-label="{{ t.posizione }}">
+      <input class="cursore" type="range" min="0" max="684" value="0" step="1" aria-label="{{ t.posizione }}">
     </div>
-    <p class="tempi"><span class="ora">0:00</span><span>11:29</span></p>
+    <p class="tempi"><span class="ora">0:00</span><span>11:24</span></p>
     <p class="errore" role="status" hidden>{{ t.errore }} <a href="{{ r }}risorse/mp3/Salve-mater-misericordiae.mp3">{{ t.errore_link }}</a>.</p>
     <audio preload="none" src="{{ r }}risorse/mp3/Salve-mater-misericordiae.mp3"></audio>
   </div>
@@ -157,6 +157,7 @@
 <footer class="contatti" id="contatti">
   <h2>{{ t.nav.contatti }}</h2>
   <p class="posta"><a href="mailto:dfalco49@gmail.com">dfalco49@gmail.com</a></p>
+  <p class="firma">{{ t.firma }}</p>
   <p>© {{ site.time | date: "%Y" }} Donato Falco. {{ t.diritti }}</p>
 </footer>
 

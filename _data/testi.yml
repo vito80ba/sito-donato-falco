@@ -4,7 +4,8 @@ it:
   sezioni: Sezioni
   lingua: Lingua
   nav: {ascolta: Ascolta, biografia: Biografia, premi: Premi, repertorio: Repertorio, attivita: Attività, pubblicazioni: Pubblicazioni, spartiti: Spartiti, immagini: Immagini, contatti: Contatti}
-  ruolo: Direttore e compositore, Bari
+  ruolo: Direttore e compositore, Bari (Italia)
+  firma: Donato Falco, Direttore e Compositore, Bari (Italia)
   alt_coro: Donato Falco davanti al Coro Costanzo Porta che applaude, nella Cattedrale di Pisa
   play: Ascolta Salve, Mater misericordiae
   pausa: Metti in pausa
@@ -54,7 +55,8 @@ en:
   sezioni: Sections
   lingua: Language
   nav: {ascolta: Listen, biografia: Biography, premi: Awards, repertorio: Repertoire, attivita: Activities, pubblicazioni: Publications, spartiti: Scores, immagini: Pictures, contatti: Contact}
-  ruolo: Conductor and composer, Bari
+  ruolo: Conductor and composer, Bari (Italy)
+  firma: Donato Falco, Conductor and Composer, Bari (Italy)
   alt_coro: Donato Falco in front of the applauding Coro Costanzo Porta in Pisa Cathedral
   play: Listen to Salve, Mater misericordiae
   pausa: Pause
@@ -104,7 +106,8 @@ fr:
   sezioni: Rubriques
   lingua: Langue
   nav: {ascolta: Écouter, biografia: Biographie, premi: Prix, repertorio: Répertoire, attivita: Activités, pubblicazioni: Publications, spartiti: Partitions, immagini: Images, contatti: Contact}
-  ruolo: Chef d’orchestre et compositeur, Bari
+  ruolo: Chef d’orchestre et compositeur, Bari (Italie)
+  firma: Donato Falco, chef d’orchestre et compositeur, Bari (Italie)
   alt_coro: Donato Falco devant le Coro Costanzo Porta qui applaudit, dans la cathédrale de Pise
   play: Écouter Salve, Mater misericordiae
   pausa: Mettre en pause
@@ -154,7 +157,8 @@ de:
   sezioni: Bereiche
   lingua: Sprache
   nav: {ascolta: Anhören, biografia: Biografie, premi: Preise, repertorio: Repertoire, attivita: Tätigkeit, pubblicazioni: Publikationen, spartiti: Noten, immagini: Bilder, contatti: Kontakt}
-  ruolo: Dirigent und Komponist, Bari
+  ruolo: Dirigent und Komponist, Bari (Italien)
+  firma: Donato Falco, Dirigent und Komponist, Bari (Italien)
   alt_coro: Donato Falco vor dem applaudierenden Coro Costanzo Porta im Dom zu Pisa
   play: Salve, Mater misericordiae anhören
   pausa: Pause

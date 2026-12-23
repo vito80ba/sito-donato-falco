@@ -20,13 +20,13 @@
   };
 
   // Lettore
-  const audio = $('audio'), cursore = $('.cursore'), barra = $('.barra'), DURATA = 688.77, testi = $('.ascolto').dataset;
+  const audio = $('audio'), cursore = $('.cursore'), barra = $('.barra'), DURATA = 684.77, testi = $('.ascolto').dataset;
   const tempo = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
   const mostra = s => {
     document.body.style.setProperty('--suonato', (s / DURATA * 100).toFixed(2) + '%');
     $$('.ora').forEach(o => o.textContent = tempo(s));
     cursore.value = s;
-    cursore.setAttribute('aria-valuetext', tempo(s) + ' ' + testi.di + ' 11:29');
+    cursore.setAttribute('aria-valuetext', tempo(s) + ' ' + testi.di + ' 11:24');
   };
   const stato = () => {
     const suona = !audio.paused;
